@@ -96,6 +96,17 @@ private:
     std::size_t size_ = 0;
 
     // Add your own private members below this line.
+  static bool isRed(Node* node);
+    static Node* rotateLeft(Node* node);
+    static Node* rotateRight(Node* node);
+    static void changeColor(Node* node);
+    Node* insertNode(
+        Node* node,
+        const K& key,
+        const V& value,
+        bool& inserted
+        );
+    int getHeight(Node* node) const;
 };
 
 #include "TreeMap.tpp"
